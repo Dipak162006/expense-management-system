@@ -1,0 +1,61 @@
+PROJECT OVERVIEW
+----------------
+Project Name: Apex (Expense Management System)
+Core Purpose: A state-of-the-art, secure, and fully responsive financial management system that delivers modern SaaS-like analytics and budgeting controls for personal and small-business financial tracking.
+Target Audience/Users: Individuals, Families, and Small Business Owners needing detailed cash flow tracking and budget management.
+
+SYSTEM ARCHITECTURE & WORKFLOW
+------------------------------
+- Frontend (Client): A decoupled React 19 Single Page Application (SPA) powered by Vite that renders the UI, interactive charts, and manages routing.
+- Backend (API): A PHP 8 RESTful API that handles business logic, securely processes incoming requests via PDO prepared statements, and manages file uploads.
+- Data Flow: The frontend communicates with the backend via Axios HTTP requests. Responses are returned in JSON format.
+- Authentication: Stateless token-based security using JSON Web Tokens (JWT). JWTs are verified on private API routes to protect endpoints and prevent session hijacking.
+- Database: MySQL database (expance_db) storing users, categories, budgets, and transactions, safeguarded against SQL injection via strict parameterized queries.
+
+TECH STACK
+----------
+- Frontend:
+  - React 19 (SPA framework)
+  - Vite (Build tool)
+  - Tailwind CSS v4 (Styling)
+  - Recharts & Framer Motion (Data visualization and animations)
+  - Axios (API client)
+  - React Router DOM v6 (Routing)
+  - jsPDF & SheetJS (Data export)
+- Backend:
+  - PHP 8 (REST API)
+  - MySQL (Database)
+  - PDO Prepared Statements (Database interaction)
+  - JWT (Authentication)
+  - BCRYPT (Password hashing)
+
+KEY FEATURES
+------------
+- SaaS Dashboard Hub: Real-time net worth counters, income/spending flow charts, and dynamic savings rates.
+- Interactive Data Visualization: 6-month historical area timelines and category-wise donut/bar charts.
+- Advanced Ledgers: Detailed registers for income and expenses with CRUD capabilities, search indexing, and complex filters.
+- Precise Budgets & Alerts: Monthly budget allocations per category with dynamic overspending warnings and live notifications.
+- Contribution Savings Goals: Savings targets tracking (e.g., Dream Home) with milestone alerts.
+- Secure File Capturing: Ability to attach and safely store receipt files (PDF/PNG/JPG) with transactions.
+- High-Performance Exports: Downloadable financial statements in PDF or Excel formats.
+- Security & Auditing: IP-tracked security logs, automated session lockouts, and JWT bearer authentication.
+
+CURRENT IMPLEMENTATION STATUS
+-----------------------------
+- Completed: 
+  - Frontend SPA architecture with Vite, React 19, and Tailwind CSS.
+  - Backend PHP REST API structure with endpoints for Auth, Expenses, Income, Budgets, and Goals.
+  - MySQL Database schema design and core data seeding.
+  - JWT Authentication middleware and BCRYPT password security.
+  - Core CRUD operations for ledgers and category management.
+- In Progress/Ongoing:
+  - Refinement of interactive Recharts components on the dashboard.
+  - Final integration testing between frontend Axios requests and backend REST API endpoints.
+
+FUTURE SCOPE
+------------
+- Multi-user Family Accounts: Allowing households to share ledgers while maintaining individual tracking.
+- Automated Bank Syncing: Integrating with third-party banking APIs (like Plaid) to pull transactions automatically.
+- Advanced AI Analytics: Machine learning models to predict future spending habits and offer personalized financial advice.
+- Mobile Application: Developing a native iOS/Android application using React Native for on-the-go expense tracking.
+- Multi-currency Support: Real-time currency conversions for international transactions and diverse account balances.
